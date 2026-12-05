@@ -61,6 +61,7 @@
           <li><a href="#research">Research</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#personal">Personal</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -461,7 +462,7 @@
           <article class="project">
             <p class="label">C++ · ESP32 · Custom PCB · RS-485</p>
             <h3><a href="https://github.com/Ruben-Parra-Montenegro/omron_to_esp32_hostlink">ESP32 to Omron PLC gateway</a></h3>
-            <p>A custom 24 V board and firmware that read Omron PLC data-memory words over RS-485 using Host Link C-mode. The firmware checks each reply’s frame check sequence before accepting a reading, serves a built-in web dashboard, and offers a captive portal for Wi-Fi setup.</p>
+            <p>A custom 24 V board and firmware meant to read Omron PLC data-memory words over RS-485 using Host Link C-mode. The firmware checks each reply’s frame check sequence, serves a built-in web dashboard, and offers a captive portal for Wi-Fi setup. This first attempt didn’t get talking to the PLC.</p>
             <span class="label project__cta" aria-hidden="true">Hardware and firmware <svg class="icon"><use href="#i-out"/></svg></span>
           </article>
 
@@ -524,10 +525,54 @@
       </div>
     </section>
 
-    <section class="section contact" id="contact">
+    <section class="section" id="personal">
       <div class="wrap">
         <header class="section-head">
           <span class="section-head__no">06</span>
+          <h2>Personal</h2>
+        </header>
+
+        <div class="personal">
+          <p class="personal__lead">I want my work to contribute to the human condition.</p>
+          <div class="personal__body">
+            <p>So many people before us built the conveniences we now use without ever noticing them. I’d like to add something to that.</p>
+            <p>That’s why I have my eye on Neuralink. They are building technology that lets people who can no longer do anything for themselves do things again. Being paralyzed seems to me like one of the worst things that can happen to a person, and helping give some of that ability back is work I’d want to be part of.</p>
+          </div>
+        </div>
+
+        <ul class="photos">
+          <li>
+            <figure class="photo">
+              <img src="assets/img/personal/lurie-cleanroom-800.webp" srcset="assets/img/personal/lurie-cleanroom-480.webp 480w, assets/img/personal/lurie-cleanroom-800.webp 800w" sizes="(min-width: 56rem) 17rem, 46vw" width="800" height="1067" loading="lazy" decoding="async" alt="Ruben in a full cleanroom suit, mask and safety glasses under yellow light, holding a patterned wafer.">
+              <figcaption><span class="label">Cleanroom</span>At the Lurie Nanofabrication Facility at the University of Michigan.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="photo">
+              <img src="assets/img/personal/omron-gateway-board-800.webp" srcset="assets/img/personal/omron-gateway-board-480.webp 480w, assets/img/personal/omron-gateway-board-800.webp 800w" sizes="(min-width: 56rem) 17rem, 46vw" width="800" height="1067" loading="lazy" decoding="async" alt="A hand holding a green circuit board with an ESP32 module, a USB-C port, a DB9 serial connector and a 24 V screw terminal.">
+              <figcaption><span class="label">Failed board</span>My attempt at a board that could talk to an Omron PLC. This one didn’t work.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="photo">
+              <img src="assets/img/personal/poweredge-r730-800.webp" srcset="assets/img/personal/poweredge-r730-480.webp 480w, assets/img/personal/poweredge-r730-800.webp 800w" sizes="(min-width: 56rem) 17rem, 46vw" width="800" height="1067" loading="lazy" decoding="async" alt="Top-down view of an open rack server showing a row of cooling fans and two GPU cards.">
+              <figcaption><span class="label">Home server</span>My Dell PowerEdge R730, with two CPUs, two Tesla K80 GPUs and 384 GB of RAM.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="photo">
+              <img src="assets/img/personal/big-sur-800.webp" srcset="assets/img/personal/big-sur-480.webp 480w, assets/img/personal/big-sur-800.webp 800w" sizes="(min-width: 56rem) 17rem, 46vw" width="800" height="1067" loading="lazy" decoding="async" alt="Coastal cliffs dropping into the Pacific Ocean at sunset.">
+              <figcaption><span class="label">Big Sur</span>The drive up from Los Angeles to Big Sur, after a work trip.</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <header class="section-head">
+          <span class="section-head__no">07</span>
           <h2>Contact</h2>
         </header>
         <p class="contact__text">I’m interested in robotics, machine vision, instrumentation, and semiconductor fabrication, and in problems I can follow far enough to see whether the solution works on the floor. Email is the best way to reach me.</p>

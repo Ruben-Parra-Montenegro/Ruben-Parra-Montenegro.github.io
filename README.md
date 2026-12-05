@@ -10,7 +10,9 @@ assets/css/style.css       Styles, light and dark themes
 assets/js/main.js          Theme toggle, mobile menu, nav highlighting
 assets/fonts/              IBM Plex Sans and Mono (SIL Open Font License 1.1)
 assets/img/favicon.svg     Favicon
+assets/img/personal/       Photos for the Personal section (WebP, metadata removed)
 assets/resume/             Résumé PDF linked from the page
+images/                    Original photos, kept out of git (see .gitignore)
 .nojekyll                  Tells GitHub Pages to serve the files as they are
 ```
 
@@ -39,6 +41,7 @@ Then open http://localhost:8000.
 
 ## Updating
 
-- Content lives in [index.html](./index.html). Each section is marked by its `id` (`work`, `experience`, `research`, `projects`, `skills`, `contact`).
+- Content lives in [index.html](./index.html). Each section is marked by its `id` (`work`, `experience`, `research`, `projects`, `skills`, `personal`, `contact`).
+- Photos in the Personal section are 3:4 WebP files at 480 and 800 pixels wide, exported from the originals in `images/` with EXIF and GPS data removed. Export new photos the same way before adding them, since phone photos carry location data.
 - The résumé PDF was compiled from `LaTeX_resume/12-3-2026/12-3-2026.tex` with the phone number removed from the heading, because this copy is public. To refresh it, compile the newest `.tex` the same way and replace `assets/resume/Ruben-Parra-Montenegro-Resume.pdf`.
 - Colors are CSS variables at the top of [style.css](./assets/css/style.css). The dark palette appears twice there, once for the toggle and once for the system preference.

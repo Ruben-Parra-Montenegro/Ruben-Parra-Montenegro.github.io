@@ -1177,6 +1177,63 @@ svg {
   font-size: 0.97rem;
 }
 
+/* ---------- Personal ---------- */
+.personal {
+  display: grid;
+  gap: clamp(1.25rem, 4vw, 4rem);
+}
+@media (min-width: 56rem) {
+  .personal {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    align-items: start;
+  }
+}
+.personal__lead {
+  max-width: 18ch;
+  font-size: clamp(1.6rem, 1rem + 2.2vw, 2.4rem);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+.personal__body {
+  display: grid;
+  gap: 1rem;
+  max-width: 60ch;
+  color: var(--ink-2);
+}
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 1rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+@media (min-width: 56rem) {
+  .photos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 1px solid var(--ink);
+  background: var(--surface);
+}
+.photo figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.photo figcaption .label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--accent-ink);
+}
+
 /* ---------- Contact and footer ---------- */
 .contact {
   padding-bottom: clamp(3.5rem, 8vw, 6rem);
