@@ -41,6 +41,7 @@ Then open http://localhost:8000.
 
 ## Updating
 
+- After changing `style.css` or `main.js`, raise the `?v=` number on their two links in [index.html](./index.html). GitHub Pages lets browsers reuse those files for 10 minutes, and without a new number a visitor can get the new page with the old stylesheet.
 - Content lives in [index.html](./index.html). Each section is marked by its `id` (`work`, `experience`, `research`, `projects`, `skills`, `personal`, `contact`).
 - Photos in the Personal section are 3:4 WebP files at 480 and 800 pixels wide, exported from the originals in `images/` with EXIF and GPS data removed. Export new photos the same way before adding them, since phone photos carry location data.
 - The résumé PDF was compiled from `LaTeX_resume/12-3-2026/12-3-2026.tex` with the phone number removed from the heading, because this copy is public. To refresh it, compile the newest `.tex` the same way and replace `assets/resume/Ruben-Parra-Montenegro-Resume.pdf`.
